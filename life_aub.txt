@@ -2,5 +2,5 @@
  life at amity is good, wonderful
  amity university is one the best university in karnatakia
  //commit from B2
-
+//commit from B3
 
