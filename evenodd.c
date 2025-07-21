@@ -1,3 +1,5 @@
+
+
 #include<stdio.h>
 int main(){
 	int num;
@@ -9,4 +11,8 @@ int main(){
 		printf("%d" is odd:);
 	return 0;
 }
+<<<<<<< HEAD
 //code completed
+=======
+//code end
+>>>>>>> B1
