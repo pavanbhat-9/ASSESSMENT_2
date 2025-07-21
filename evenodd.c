@@ -16,7 +16,12 @@ int main(){
 =======
 //code end
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> B1
 =======
 //b2 branch added 
 >>>>>>> B2
+=======
+//b2 branch added
+//b3 branch added
+>>>>>>> B3
