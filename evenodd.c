@@ -9,3 +9,4 @@ int main(){
 		printf("%d" is odd:);
 	return 0;
 }
+//code completed
