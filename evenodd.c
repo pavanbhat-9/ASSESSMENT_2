@@ -15,4 +15,8 @@ int main(){
 //code completed
 =======
 //code end
+<<<<<<< HEAD
 >>>>>>> B1
+=======
+//b2 branch added 
+>>>>>>> B2

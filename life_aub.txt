@@ -1,4 +1,6 @@
  my name is pavan, im studing in aub
  life at amity is good, wonderful
- amity university is one the best university in karnataka
+ amity university is one the best university in karnatakia
+ //commit from B2
+
 
